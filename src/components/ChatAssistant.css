@@ -1,0 +1,199 @@
+
+.food-ai-widget {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+  font-family: inherit;
+}
+
+.food-ai-toggle {
+  width: 62px;
+  height: 62px;
+  border: none;
+  border-radius: 50%;
+  background: #ff6b35;
+  color: white;
+  font-size: 26px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s ease;
+}
+
+.food-ai-toggle:hover {
+  background: #e95625;
+  transform: translateY(-4px);
+}
+
+.food-ai-panel {
+  position: absolute;
+  right: 0;
+  bottom: 78px;
+  width: 350px;
+  height: 470px;
+  max-height: calc(100vh - 125px);
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #eee;
+}
+
+.food-ai-header {
+  background: #ff6b35;
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.food-ai-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.food-ai-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: white;
+  color: #ff6b35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.food-ai-heading h6 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.food-ai-heading small {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+}
+
+.ai-online-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #65ed9b;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.food-ai-close {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.food-ai-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fafafa;
+}
+
+.food-ai-message {
+  max-width: 85%;
+  padding: 11px 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.food-ai-bot {
+  align-self: flex-start;
+  background: white;
+  color: #333;
+  border: 1px solid #eee;
+  border-bottom-left-radius: 4px;
+}
+
+.food-ai-user {
+  align-self: flex-end;
+  background: #ff6b35;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.ai-typing {
+  color: #888;
+  font-style: italic;
+}
+
+.food-ai-input-area {
+  padding: 12px;
+  display: flex;
+  gap: 8px;
+  background: white;
+  border-top: 1px solid #eee;
+}
+
+.food-ai-input-area input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ddd;
+  outline: none;
+  border-radius: 25px;
+  padding: 11px 14px;
+  font-size: 13px;
+}
+
+.food-ai-input-area input:focus {
+  border-color: #ff6b35;
+}
+
+.food-ai-input-area button {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: #ff6b35;
+  color: white;
+  cursor: pointer;
+}
+
+.food-ai-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .food-ai-widget {
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .food-ai-panel {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: 88px;
+    width: auto;
+    height: min(470px, calc(100vh - 120px));
+  }
+
+  .food-ai-toggle {
+    width: 56px;
+    height: 56px;
+  }
+}
